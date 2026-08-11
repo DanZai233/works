@@ -66,6 +66,8 @@ npm run preview
 
 网站展示了以下开源项目：
 
+- **声创 Aicho Muse**: AI 创作伴侣，语音/打字对话式文学创作
+- **小小山谷农场 (Tiny Valley Farm)**: 纯 Canvas 2D 种田游戏
 - **一言 PRO (Hitokoto)**: 极简随机短句站点与开放 API
 - **GENSO-GEO**: 东方 Project 风格地缘幻想命名工具
 - **面了么 Mianleme**: 面试日程管理工具

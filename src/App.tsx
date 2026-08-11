@@ -7,6 +7,21 @@ import ThemeToggle from "./components/ThemeToggle";
 
 const projects = [
   {
+    name: "声创 Aicho Muse",
+    description: "AI 创作伴侣，通过语音或打字与自定义人设的 AI 缪斯对话，在聊天中完成小说、散文、诗歌等文学创作。支持多人协作、角色关系图和 Fish Audio 语音。",
+    githubUrl: "https://github.com/DanZai233/aicho-muse",
+    demoUrl: "https://muse.danzaii.cn",
+    tags: ["AI", "Writing", "Voice"],
+    color: "text-indigo-600 border-indigo-100 bg-indigo-50/50",
+  },
+  {
+    name: "小小山谷农场 (Tiny Valley Farm)",
+    description: "纯 Canvas 2D 种田游戏，零依赖即开即玩。包含 NPC 托管、四季天气、周末集市、果酱工坊、年末评价等完整经营循环。",
+    githubUrl: "https://github.com/DanZai233/tiny-farm",
+    tags: ["Game", "Canvas", "Farming"],
+    color: "text-green-600 border-green-100 bg-green-50/50",
+  },
+  {
     name: "一言 PRO (Hitokoto)",
     description: "极简随机短句站点，收录 8000+ 条短句，支持分类句库、开放 API、海报生成和沉浸式阅读。",
     githubUrl: "https://github.com/DanZai233/Hitokoto",
