@@ -7,6 +7,14 @@ import ThemeToggle from "./components/ThemeToggle";
 
 const projects = [
   {
+    name: "缪斯信笺 MuseLetter",
+    description: "无需登录的「写信 → AI 回信 → 有声朗读」应用。选一位人设对象写一封信，回信按段落浮现、用他/她的声音读出来，还能生成分享链接。",
+    githubUrl: "https://github.com/DanZai233/aicho-muse-letter",
+    demoUrl: "https://letter.danzaii.cn",
+    tags: ["AI", "Letter", "TTS"],
+    color: "text-rose-600 border-rose-100 bg-rose-50/50",
+  },
+  {
     name: "声创 Aicho Muse",
     description: "AI 创作伴侣，通过语音或打字与自定义人设的 AI 缪斯对话，在聊天中完成小说、散文、诗歌等文学创作。支持多人协作、角色关系图和 Fish Audio 语音。",
     githubUrl: "https://github.com/DanZai233/aicho-muse",
