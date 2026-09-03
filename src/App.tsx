@@ -7,6 +7,13 @@ import ThemeToggle from "./components/ThemeToggle";
 
 const projects = [
   {
+    name: "Hugo Post Manager",
+    description: "可视化管理 Hugo 博客：连接 GitHub 仓库后直接编辑 Markdown 和 Front Matter，实时预览，配合 AI 写作助手和 Actions 部署联动。",
+    githubUrl: "https://github.com/DanZai233/Hugo-Post-Manager",
+    tags: ["Hugo", "AI", "Writing"],
+    color: "text-sky-600 border-sky-100 bg-sky-50/50",
+  },
+  {
     name: "缪斯信笺 MuseLetter",
     description: "无需登录的「写信 → AI 回信 → 有声朗读」应用。选一位人设对象写一封信，回信按段落浮现、用他/她的声音读出来，还能生成分享链接。",
     githubUrl: "https://github.com/DanZai233/aicho-muse-letter",
