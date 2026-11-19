@@ -66,6 +66,7 @@ npm run preview
 
 网站展示了以下开源项目：
 
+- **表情仓 StickerVault**: 本地跨平台表情管理器，保留动图原件，支持离线 OCR 标签和菜单栏快捷面板
 - **缪斯信笺 MuseLetter**: 写信 → AI 回信 → 有声朗读，无需登录
 - **声创 Aicho Muse**: AI 创作伴侣，语音/打字对话式文学创作
 - **小小山谷农场 (Tiny Valley Farm)**: 纯 Canvas 2D 种田游戏

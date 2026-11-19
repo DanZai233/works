@@ -7,6 +7,13 @@ import ThemeToggle from "./components/ThemeToggle";
 
 const projects = [
   {
+    name: "表情仓 StickerVault",
+    description: "本地跨平台表情管理器，收集 QQ、微信、本地文件夹等来源的表情，保留动图原件，支持离线 OCR 标签、搜索、拖拽和菜单栏快捷面板。各平台接入范围以仓库说明为准。",
+    githubUrl: "https://github.com/DanZai233/sticker-vault",
+    tags: ["Electron", "Local-first", "OCR"],
+    color: "text-emerald-700 border-emerald-100 bg-emerald-50/50",
+  },
+  {
     name: "Hugo Post Manager",
     description: "可视化管理 Hugo 博客：连接 GitHub 仓库后直接编辑 Markdown 和 Front Matter，实时预览，配合 AI 写作助手和 Actions 部署联动。",
     githubUrl: "https://github.com/DanZai233/Hugo-Post-Manager",
