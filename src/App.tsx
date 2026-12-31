@@ -7,6 +7,14 @@ import ThemeToggle from "./components/ThemeToggle";
 
 const projects = [
   {
+    name: "口袋音乐键盘 PocketPop",
+    description: "在手机或电脑上弹一台 25 键口袋琴。挑首喜欢的 MIDI，跟着琴键上的光圈慢慢练，或者打开音游模式，跟着节拍挑战连击。还可以换皮肤、切换音色，接上自己的 MIDI 键盘。",
+    githubUrl: "https://github.com/DanZai233/PocketPop",
+    demoUrl: "https://pocketpop.danzaii.cn/",
+    tags: ["React", "Web Audio", "MIDI"],
+    color: "text-teal-700 border-teal-100 bg-teal-50/50",
+  },
+  {
     name: "表情仓 StickerVault",
     description: "本地跨平台表情管理器，收集 QQ、微信、本地文件夹等来源的表情，保留动图原件，支持离线 OCR 标签、搜索、拖拽和菜单栏快捷面板。各平台接入范围以仓库说明为准。",
     githubUrl: "https://github.com/DanZai233/sticker-vault",
